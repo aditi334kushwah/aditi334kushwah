@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''# Hi, I'm Aditi Kushwah 👋
+ Hi, I'm Aditi Kushwah 👋
 
 ### Full Stack Developer | Python · Django · Next.js · React
 
